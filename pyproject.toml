@@ -1,0 +1,16 @@
+[project]
+name = "fin-nlp-ml-pipeline"
+version = "1.0.0"
+description = "Productionized Financial News Sentiment & Signal Backtesting ML Pipeline."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
